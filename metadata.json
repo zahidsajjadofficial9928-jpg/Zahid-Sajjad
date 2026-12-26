@@ -1,0 +1,6 @@
+{
+  "name": "Lucky Gift World",
+  "description": "Play free Gift Catcher mini-games, complete daily missions, and collect demo coins in a playful rewards prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

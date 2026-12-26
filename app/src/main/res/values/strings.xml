@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">Lucky Gift World</string>
+    <string name="brand_title">LUCKY GIFT WORLD</string>
+    <string name="brand_tagline">PLAY • ACHIEVE • REWARD</string>
+    <string name="stat_demo_coins">DEMO COINS</string>
+    <string name="stat_best_score">BEST SCORE</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_missions">Missions</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_gifts">Gifts</string>
+
+    <string name="home_welcome_title">Welcome to Lucky Gift World</string>
+    <string name="home_welcome_body">Play free mini-games, complete missions and collect demo coins. No deposit required.</string>
+    <string name="home_play_now">PLAY NOW</string>
+    <string name="home_todays_activity">Today\'s Activity</string>
+    <string name="home_daily_bonus_title">Daily visit bonus</string>
+    <string name="home_daily_bonus_subtitle">Open the game once a day</string>
+    <string name="home_daily_collect">Collect +10</string>
+    <string name="home_daily_collected">Collected</string>
+    <string name="home_progress_title">Your progress</string>
+    <string name="home_level_badge">Level %1$d</string>
+    <string name="home_progress_hint">Earn demo coins by playing. Level is based on your best score.</string>
+    <string name="home_urdu_notice">یہ ابتدائی مفت ورژن ہے۔ Coins صرف Demo points ہیں؛ ان کی کوئی نقد قیمت نہیں اور Easypaisa ادائیگی ابھی فعال نہیں۔</string>
+    <string name="home_footer">Lucky Gift World • Free playable prototype • Demo rewards only</string>
+
+    <string name="games_title">Mini Games</string>
+    <string name="games_subtitle">Choose a game and beat your high score.</string>
+    <string name="game_catcher_title">Gift Catcher</string>
+    <string name="game_catcher_desc">Move your basket to catch gifts and avoid bombs. 30-second round.</string>
+    <string name="game_start">START GAME</string>
+    <string name="game_play_again">PLAY AGAIN</string>
+    <string name="game_done">Done</string>
+    <string name="game_end_round">End round</string>
+    <string name="game_score_label">Score: %1$d</string>
+    <string name="game_time_label">%1$ds</string>
+    <string name="game_hint_drag">Slide your finger left or right across the arena to move the basket.</string>
+    <string name="game_round_complete_title">Round Complete!</string>
+    <string name="game_new_best_badge">New Best Score!</string>
+    <string name="game_earned_summary">+%1$d demo coins earned</string>
+    <string name="game_breakdown_gifts">Gifts caught (%1$d × 2)</string>
+    <string name="game_breakdown_round">Round completion bonus</string>
+    <string name="game_breakdown_score20">Score 20+ bonus</string>
+    <string name="game_canvas_cd">Gift Catcher game arena</string>
+    <string name="game_best_pill">Best: %1$d</string>
+    <string name="game_rounds_pill">Rounds: %1$d</string>
+
+    <string name="missions_title">Daily Missions</string>
+    <string name="missions_subtitle">Complete these tasks to earn demo coins.</string>
+    <string name="mission_play_title">Play one round</string>
+    <string name="mission_play_reward">Reward: 15 demo coins</string>
+    <string name="mission_score_title">Reach score 20</string>
+    <string name="mission_score_reward">Reward: 20 demo coins</string>
+    <string name="mission_bonus_title">Collect daily bonus</string>
+    <string name="mission_bonus_reward">Reward: 10 demo coins</string>
+    <string name="mission_completed">Completed</string>
+
+    <string name="wallet_title">My Wallet</string>
+    <string name="wallet_balance_label">Demo coin balance</string>
+    <string name="wallet_urdu_notice">یہ حقیقی رقم نہیں ہے۔ فی الحال Cash Withdrawal دستیاب نہیں۔ حقیقی ادائیگی کے لیے کاروباری فنڈنگ، قانونی منظوری اور منظور شدہ Easypaisa payout integration ضروری ہیں۔</string>
+    <string name="wallet_withdrawal_title">Withdrawal status</string>
+    <string name="wallet_withdrawal_desc">No real-money withdrawals are enabled in this prototype.</string>
+    <string name="wallet_easypaisa_btn">Easypaisa — Not active</string>
+    <string name="wallet_easypaisa_dialog_title">Easypaisa Payouts Unavailable</string>
+    <string name="wallet_easypaisa_dialog_body">Real Easypaisa payouts are not enabled in this free prototype. Demo coins hold zero cash value and cannot be withdrawn.</string>
+    <string name="wallet_activity_title">Recent Activity</string>
+    <string name="wallet_activity_empty_title">No activity yet</string>
+    <string name="wallet_activity_empty_body">Collect your daily bonus, play Gift Catcher, or redeem a demo gift to see entries here.</string>
+
+    <string name="gifts_title">Gift Store</string>
+    <string name="gifts_subtitle">Demo catalogue — no real fulfilment yet.</string>
+    <string name="gifts_demo_badge">DEMO</string>
+    <string name="gift_mobile_load">Mobile Load</string>
+    <string name="gift_earbuds">Earbuds</string>
+    <string name="gift_smart_watch">Smart Watch</string>
+    <string name="gift_cost_format">Demo redemption: %1$d coins</string>
+    <string name="gift_needed_format">Need %1$d more</string>
+    <string name="gift_redeem">Redeem</string>
+    <string name="gift_confirm_title">Confirm Demo Redemption</string>
+    <string name="gift_confirm_body">Redeem %1$s for %2$d demo coins? This is a demo only; no real gift will be sent.</string>
+    <string name="gift_confirm_action">Confirm</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+
+    <string name="msg_daily_bonus_added">10 demo coins added!</string>
+    <string name="msg_daily_bonus_already">Daily bonus already collected today.</string>
+    <string name="msg_not_enough_coins">Not enough demo coins yet. Keep playing!</string>
+    <string name="msg_redeem_success">Demo redemption recorded. No physical gift is being dispatched.</string>
+    <string name="cd_hero_banner">Lucky Gift World decorative gifts and coins banner</string>
+    <string name="cd_demo_coins_icon">Demo coins icon</string>
+    <string name="cd_best_score_icon">Best score trophy icon</string>
+    <string name="cd_life_active">Remaining life</string>
+    <string name="cd_life_lost">Lost life</string>
+</resources>
